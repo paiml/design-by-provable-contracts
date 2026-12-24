@@ -12,7 +12,7 @@
 
 Companion repository for the **Design by Provable Contracts** Coursera
 course — course 7 of the
-[Rust for Data Engineering](https://www.coursera.org/specializations/rust-for-data-engineering)
+[Rust for Data Engineering](https://www.coursera.org/specializations/rust)
 specialization.
 
 ## The `pv` workflow
@@ -171,7 +171,7 @@ teaching repo is the small, end-to-end-readable version.
 For more `pv` workflows and the contract language, see:
 - [`pv --help`](https://github.com/paiml/aprender/tree/main/crates/aprender-contracts-cli) — 27 subcommands
 - [`aprender-contracts` README](https://github.com/paiml/aprender/tree/main/crates/aprender-contracts) — the engine itself
-- The rest of the [Rust for Data Engineering](https://www.coursera.org/specializations/rust-for-data-engineering) specialization
+- The rest of the [Rust for Data Engineering](https://www.coursera.org/specializations/rust) specialization
 
 ## License
 
